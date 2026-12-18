@@ -6,13 +6,8 @@ Trabajo en varios proyectos grandes utilizando muchas herramientas como **Typesc
 - **breat** Un bot multipropósito de Discord que presta servicio a más de 15,000 servidores de Discord y 100,000 de usuarios. Hecho con  [**discordjs**](https://github.com/discordjs/discord.js)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=afectas&theme=tokyonight&hide_border=true&show_icons=true#gh-dark-mode-only" />
-  <img src="https://github-readme-stats.vercel.app/api?username=afectas&theme=default&hide_border=true&show_icons=true#gh-light-mode-only" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afectas&layout=compact&theme=tokyonight&hide_border=true#gh-dark-mode-only" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afectas&layout=compact&theme=default&hide_border=true#gh-light-mode-only" />
+  <img src="https://github-readme-stats.vercel.app/api?username=afectas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=ffffff&icon_color=ffffff" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afectas&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=ffffff" />
 </p>
 
 Contactame:
